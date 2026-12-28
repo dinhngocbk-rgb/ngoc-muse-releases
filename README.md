@@ -1,4 +1,4 @@
-# Ngoc Muse tool — Phiên bản mới nhất v0.9.13 (28/12/2026)
+# Ngoc Muse tool — Phiên bản mới nhất v0.9.14 (29/12/2026)
 
 ## Tải bản mới nhất
 
@@ -6,23 +6,19 @@ Chọn đúng loại máy:
 
 | Máy của bạn | Tải xuống |
 | --- | --- |
-| **Windows 64-bit (v0.9.13 — Mới nhất)** | [Tải cho Windows](https://github.com/dinhngocbk-rgb/ngoc-muse-releases/releases/latest/download/Ngoc-Muse-tool-Windows-x64.zip) |
+| **Windows 64-bit (v0.9.14 — Mới nhất)** | [Tải cho Windows](https://github.com/dinhngocbk-rgb/ngoc-muse-releases/releases/latest/download/Ngoc-Muse-tool-Windows-x64.zip) |
 | Mac chip M — Apple Silicon (v0.9.10) | [Tải cho Mac chip M](https://github.com/dinhngocbk-rgb/ngoc-muse-releases/releases/download/muse-v0.9.10/Ngoc-Muse-tool-macOS-Apple-Silicon.zip) |
 | Mac dùng chip Intel (v0.9.10) | [Tải cho Mac Intel](https://github.com/dinhngocbk-rgb/ngoc-muse-releases/releases/download/muse-v0.9.10/Ngoc-Muse-tool-macOS-Intel.zip) |
 
-- Trang chi tiết bản phát hành mới nhất (`v0.9.13`): https://github.com/dinhngocbk-rgb/ngoc-muse-releases/releases/latest
-- Xem loại chip Mac tại menu Apple > About This Mac (Giới thiệu về máy Mac này).
+- Trang chi tiết bản phát hành mới nhất (`v0.9.14`): https://github.com/dinhngocbk-rgb/ngoc-muse-releases/releases/latest
 
-## Điểm mới trên v0.9.13 (28/12/2026)
+## Điểm mới trên v0.9.14 (29/12/2026)
 
-- **Tab mới `🎞 Sao chép & Muse 2.0`:**
-  - **Đọc thoại & Sao chép Video mẫu (4–6 cảnh):** Kéo thả video mẫu (`.mp4`, `.mov`, `.webm`) tự động lọc nhạc nền đọc chép lời thoại tiếng Việt, khóa ảnh sản phẩm/nhân vật, viết lại kịch bản và tạo chuỗi 4–6 ảnh AI kèm prompt chuyển động đẩy thẳng vào Hàng đợi.
-  - **Bàn đa phương tiện Muse 2.0 Gốc:** Đính kèm trực tiếp **Video gốc (`.mp4/.mov` tối đa 120s)**, **File Voice/Âm thanh (`.mp3/.wav/.m4a`)** và **tối đa 16 ảnh** để *Sao chép chuyển động & góc máy*, *Chỉnh sửa chi tiết video gốc*, hoặc *Nối dài tiếp diễn đuôi video*.
-- **Mở trần 16 ảnh tham chiếu (`40 MB/tệp`, tổng `100 MB`)** trên toàn bộ khung soạn thảo chính, sửa tác vụ và kéo-thả.
-- **Tự gia hạn phiên ngầm `One-Tap` (+30 đến +90 ngày)** kèm nghỉ 65 phút theo giới hạn giờ Muse và khóa tắt tiếng trình duyệt ngầm 3 lớp.
+- **Mặc định Chuẩn Muse Video 2.0 Khóa Mặt (`@Image1..N`):** Tự động gắn mã neo `@Image1`, `@Image2`... theo đúng thứ tự cho từng ảnh thả trực tiếp và từng `@tag` nhân vật/bối cảnh. Không tự nhồi văn bản chỉ đạo dài làm loãng nhận diện khuôn mặt — giúp cả clip ngắn **5s–10s** lẫn **30s** đều khóa chuẩn nét mặt gốc và tiết kiệm hạn mức tài khoản.
+- **Công tắc `🎬 Phim điện ảnh` tùy chọn:** Tích ô **`🎬 Phim điện ảnh`** trên khung soạn thảo chính hoặc trong tab **Sao chép & Muse 2.0** khi muốn bật thêm lớp đạo diễn góc máy, ánh sáng và nhịp cắt cảnh điện ảnh.
+- **Tab `🎞 Sao chép & Muse 2.0` + Mở trần 16 ảnh (`40 MB/tệp`, tổng `100 MB`) + Tự gia hạn `One-Tap` (+30 đến +90 ngày).**
 
 ## Cài đặt & Cập nhật tự động
 
 - **Windows:** Giải nén toàn bộ tệp ZIP, mở `Ngoc Muse tool.exe` (giữ nguyên thư mục `_internal` đi kèm cạnh file EXE) -> bấm **Bản quyền** góc phải trên -> dán mã `MUSE-...`.
-- **Mac:** Giải nén ZIP, kéo `Ngoc Muse tool.app` vào `Applications` rồi mở. Nếu macOS hỏi lần đầu, vào **System Settings > Privacy & Security > Open Anyway**.
 - **Cập nhật online:** Tool tự kiểm tra bản mới khi mở, xác minh chữ ký số & SHA-256 trước khi cập nhật, giữ nguyên toàn bộ tài khoản, proxy và danh sách công việc trên máy.
